@@ -146,10 +146,11 @@ if(tm && window.innerWidth>=760) tm.open=true;
 })();
 
 /* ---------- vercel web analytics ---------- */
-(function(){var s=document.createElement("script");s.defer=true;s.src="/_vercel/insights/script.js";document.head.appendChild(s);})();
+(function(){if(window.nibInternal)return;var s=document.createElement("script");s.defer=true;s.src="/_vercel/insights/script.js";document.head.appendChild(s);})();
 
 /* ---------- consentimento para GA4 e Clarity ---------- */
 (function(){
+  if(window.nibInternal)return;
   var KEY="nib_analytics_consent_v1";
   var EN=(document.documentElement.lang||"").toLowerCase().indexOf("en")===0;
   function atualizar(escolha){
@@ -194,12 +195,8 @@ if(tm && window.innerWidth>=760) tm.open=true;
 /* ---------- eventos de navegacao e conversao assistida no GA4 ---------- */
 (function(){
   function medir(nome,parametros){
+    if(window.nibInternal)return;
     var dados=parametros||{};
-    try{
-      if(localStorage.getItem("nib_internal_traffic_v1")==="1"){
-        dados=Object.assign({},dados,{traffic_type:"internal"});
-      }
-    }catch(e){}
     if(typeof window.gtag==="function") window.gtag("event",nome,dados);
     if(typeof window.clarity==="function") window.clarity("event",nome);
   }
