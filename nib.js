@@ -194,7 +194,13 @@ if(tm && window.innerWidth>=760) tm.open=true;
 /* ---------- eventos de navegacao e conversao assistida no GA4 ---------- */
 (function(){
   function medir(nome,parametros){
-    if(typeof window.gtag==="function") window.gtag("event",nome,parametros||{});
+    var dados=parametros||{};
+    try{
+      if(localStorage.getItem("nib_internal_traffic_v1")==="1"){
+        dados=Object.assign({},dados,{traffic_type:"internal"});
+      }
+    }catch(e){}
+    if(typeof window.gtag==="function") window.gtag("event",nome,dados);
     if(typeof window.clarity==="function") window.clarity("event",nome);
   }
   document.addEventListener("click",function(e){
