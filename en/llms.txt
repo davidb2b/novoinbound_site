@@ -12,7 +12,7 @@ Canonical citation: LIMA, David Costa. What Is the New Inbound, Really? B2B Insi
 
 - [Full text in HTML](https://novoinbound.com.br/en/)
 - [Full text in markdown](https://novoinbound.com.br/en/manifesto.md): for machine reading
-- [Portuguese original](https://novoinbound.com.br/)
+- [Portuguese original](https://b2binsiders.com.br/novo-inbound)
 
 ## What marketing is for
 
