@@ -2,6 +2,28 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://b2binsiders.com.br/novo-inbound",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "https://b2binsiders.com.br/novo-inbound",
+      "permanent": true
+    },
+    {
+      "source": "/manifesto.md",
+      "destination": "https://b2binsiders.com.br/novo-inbound",
+      "permanent": true
+    },
+    {
+      "source": "/llms.txt",
+      "destination": "https://b2binsiders.com.br/llms-full.txt",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
