@@ -1,6 +1,6 @@
 # novoinbound.com.br
 # Este conteúdo é aberto. Queremos ser lidos, indexados e citados.
-# Última revisão: 2026-07-25
+# Última revisão: 2026-08-13
 
 User-agent: *
 Allow: /

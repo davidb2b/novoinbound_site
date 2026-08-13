@@ -27,7 +27,7 @@ A partir daqui, todo commit na branch `main` publica sozinho.
 | `manifesto.md` | A mesma íntegra em markdown. Serve para IA, wiki, documento interno e para quem for citar |
 | `llms.txt` | Resumo estruturado do site para agentes. Evidência de uso real é baixa, mas o custo é zero |
 | `robots.txt` | Libera explicitamente os bots de citação de IA. **Leia os comentários antes de mudar** |
-| `sitemap.xml` | Duas URLs, com `lastmod`. Atualize a data quando editar o conteúdo |
+| `sitemap.xml` | As duas páginas HTML canônicas, com `lastmod`. As versões Markdown ficam acessíveis pelo `Link` HTTP e pelo `llms.txt`, sem gerar ruído de indexação |
 | `vercel.json` | Headers de segurança, cache e `Content-Type` correto do `.md` |
 | `og-novo-inbound.png` | Imagem de compartilhamento, 1200x630 |
 | `david-costa-lima.jpg` | Retrato do autor, 640x640 |
@@ -37,9 +37,9 @@ A partir daqui, todo commit na branch `main` publica sozinho.
 
 ## Pendências antes de considerar publicado
 
-- [ ] Confirmar o link da Formação: hoje aponta para `https://b2binsiders.com.br/formacao-e-mentoria/`
-- [ ] Decidir o que acontece com a página equivalente no site da B2B Insiders. O caminho limpo é `301` para cá, para as duas não competirem no índice
-- [ ] Cadastrar a propriedade no [Google Search Console](https://search.google.com/search-console) e enviar o sitemap
+- [x] Confirmar o link da Formação: aponta para `https://b2binsiders.com.br/formacao`
+- [x] Redirecionar a página equivalente no site da B2B Insiders para este domínio
+- [x] Cadastrar a propriedade no [Google Search Console](https://search.google.com/search-console) e enviar o sitemap
 - [ ] Cadastrar no [Bing Webmaster Tools](https://www.bing.com/webmasters), que alimenta o Copilot
 - [ ] Comprar `novoinboundb2b.com.br` como defensivo, apontando para cá
 

@@ -202,7 +202,9 @@ if(tm && window.innerWidth>=760) tm.open=true;
   }
   document.addEventListener("click",function(e){
     var link=e.target.closest&&e.target.closest("a");
-    if(link&&link.classList.contains("c1")){
+    if(link&&link.getAttribute("data-cta-id")){
+      medir("cta_click",{cta_id:link.getAttribute("data-cta-id"),link_url:link.href,language:document.documentElement.lang});
+    }else if(link&&link.classList.contains("c1")){
       medir("cta_click",{cta_id:"formacao",link_url:link.href,language:document.documentElement.lang});
     }else if(link&&link.classList.contains("c2")){
       medir("cta_click",{cta_id:"b2b_insiders",link_url:link.href,language:document.documentElement.lang});
